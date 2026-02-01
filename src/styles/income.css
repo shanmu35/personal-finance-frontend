@@ -1,0 +1,18 @@
+/* .income-card {
+  width: 360px;
+} */
+
+
+
+
+
+.income-wrapper {
+  min-height: calc(100vh - 70px); /* navbar height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.income-card {
+  width: 360px;
+}

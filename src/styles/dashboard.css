@@ -1,0 +1,51 @@
+/* .main-content {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b1055, #0f2027);
+}
+
+.page {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 900px;
+} */
+
+
+
+.page-wrapper {
+  min-height: 100vh;
+  padding-top: 100px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background: linear-gradient(135deg, #2b1055, #0f2027);
+}
+
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px 40px;
+  border-radius: 14px;
+
+  display: flex;
+  gap: 60px;
+
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.stat h4 {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.stat p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
